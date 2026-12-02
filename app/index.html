@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,6 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="color-scheme" content="light" />
   <meta name="theme-color" content="#f3eee4" />
+  <meta name="description" content="Customer segmentation with RFM analysis and K-Means clustering on the UCI Online Retail dataset. Explore the segments, or score a customer and get suggested actions." />
+  <link rel="canonical" href="https://customer-segmentation-rfm-app.vercel.app/" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Customer Segmentation Report" />
+  <meta property="og:title" content="Customer Segmentation Report" />
+  <meta property="og:description" content="Explore RFM and K-Means customer segments, or score a customer and get suggested actions." />
+  <meta property="og:url" content="https://customer-segmentation-rfm-app.vercel.app/" />
+  <meta property="og:image" content="https://customer-segmentation-rfm-app.vercel.app/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Customer Segmentation Report: 4,338 accounts in four segments, VIP, Loyal High-Spender, Mid-Value and At Risk" />
+  <meta name="twitter:card" content="summary_large_image" />
   <title>Customer Segmentation Report</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -88,7 +102,7 @@
     <section id="predictor" class="view">
       <h2>Account Lookup</h2>
       <p class="description">
-        Score a customer using the trained model - enter their RFM values
+        Score a customer using the trained model -- enter their RFM values
         directly, or upload transaction history and let the lookup compute
         RFM for you.
       </p>
@@ -123,7 +137,7 @@
           <p>
             Upload a CSV with columns <code>InvoiceNo</code>, <code>CustomerID</code>,
             <code>InvoiceDate</code>, <code>Quantity</code>, <code>UnitPrice</code>.
-            One row per transaction line - an account with several past orders
+            One row per transaction line -- an account with several past orders
             should have multiple rows.
           </p>
           <p class="caption">Example format:</p>
@@ -171,7 +185,7 @@
             Recency (days since last purchase), Frequency (number of orders), and
             Monetary (total spend). These feed a rule-based scoring system and a
             K-Means clustering model, labeled by ranking each cluster's average
-            spend rather than a fixed index - so labeling stays correct however
+            spend rather than a fixed index -- so labeling stays correct however
             the model is retrained.
           </p>
         </article>
@@ -179,7 +193,7 @@
           <h3>Dataset</h3>
           <p>
             <a href="https://archive.ics.uci.edu/dataset/352/online+retail" target="_blank" rel="noopener">UCI Online Retail Dataset</a>
-            - around 540,000 transactions from a UK-based online retailer, 2010-2011.
+            -- around 540,000 transactions from a UK-based online retailer, 2010-2011.
           </p>
         </article>
         <article class="card method-card">

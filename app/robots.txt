@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://customer-segmentation-rfm-app.vercel.app/sitemap.xml
